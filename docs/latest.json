@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09 12:49 UTC",
-  "generated_at_local": "2026-12-09 20:49",
-  "report_date": "2026-12-09",
+  "generated_at": "2026-12-10 15:26 UTC",
+  "generated_at_local": "2026-12-10 23:26",
+  "report_date": "2026-12-10",
   "lookback_days": 7,
   "summary": {
     "page_title": "招标雷达 Tender Radar",
     "page_subtitle": "烟草吸烟空间与相邻模块化空间公开项目监测 / Public-source feed for smoking-space and adjacent-space projects.",
-    "overview": "本次共采集 11 条公开项目，优先跟进烟草系统与吸烟空间直接机会。 / 11 public notices collected; prioritize tobacco-system and smoking-space direct-fit opportunities first."
+    "overview": "本次共采集 18 条公开项目，优先跟进烟草系统与吸烟空间直接机会。 / 18 public notices collected; prioritize tobacco-system and smoking-space direct-fit opportunities first."
   },
   "stats": {
-    "total_items": 11,
+    "total_items": 18,
     "high_priority": 2,
-    "medium_priority": 6,
-    "direct_opportunities": 8,
+    "medium_priority": 10,
+    "direct_opportunities": 12,
     "source_count": 1
   },
   "coverage": {
@@ -24,7 +24,7 @@
     "fallback_query_count": 98
   },
   "source_counts": {
-    "Yahoo Search Fallback": 11
+    "Yahoo Search Fallback": 18
   },
   "source_health": [
     {
@@ -54,8 +54,8 @@
       "kind": "search-fallback",
       "homepage": "https://search.yahoo.com/",
       "status": "ok",
-      "success_count": 12,
-      "failure_count": 28,
+      "success_count": 24,
+      "failure_count": 23,
       "last_error": "官方检索接口返回服务器异常，疑似站点临时波动或触发访问限制，系统已自动切换补充检索。",
       "name_zh": "Yahoo 公开检索补充源",
       "display_error": "本轮已成功提取部分结果，个别检索词未返回有效公告，系统已保留可用线索。"
@@ -74,7 +74,7 @@
   ],
   "top_direct_items": [
     {
-      "id": 100005,
+      "id": 100011,
       "title": "浙江省烟草公司杭州市公司2026年杭州烟草文明吸烟环境采购项目（健康精品线路）-中标候选人公示_交易公开_国家公共资源交易平台",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "id": 100004,
+      "id": 100012,
       "title": "河南省烟草公司新乡市公司2026年新乡文明吸烟环境建设物资采购项目-中标候选人公示_交易公开_国家公共资源交易平台",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
@@ -131,6 +131,62 @@
       "tags_zh": [
         "烟草系统",
         "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100004,
+      "title": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/11/30 山东省公共资源交易中心 招标公告 [招标计划]将军烟草集团有限公司招...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://ggzyjyzx.shandong.gov.cn/art/2026/11/30/art_347674_11598048.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "2026/11/30",
+      "region": "山东省",
+      "amount": "",
+      "snippet": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/11/30 山东省公共资源交易中心 招标公告 [招标计划]将军烟草集团有限公司招...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100008,
+      "title": "陕西中烟工业有限责任公司企业云平台运营与运维项目（2027）招标公告_交易公开_国家公共资源交易平台",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0101/20261130/00672908c9f89c01422288eecaf62040cc77.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 中国烟草 招标公告",
+      "published": "2026-11-30",
+      "region": "",
+      "amount": "",
+      "snippet": "陕西中烟工业有限责任公司企业云平台运营与运维项目（2027）招标公告_交易公开_国家公共资源交易平台 首页 > 交易公开 > 工程建设 陕西中烟工业有限责任公司企业云平台运营与运维项目（2027）招标公告 招标项目编号：C1100005528016557001 信息来源： 中国烟草总公司采购交易平台 招标/资审公告 开标记录 交易结果公示 招标/资审文件澄清 陕西中烟工业有限责任公司企业云平台运营与运维项目（2027）招标公告 2026-11-30 暂无数据 暂无数据 暂无数据",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
       ]
     },
     {
@@ -162,35 +218,7 @@
       ]
     },
     {
-      "id": 100010,
-      "title": "许昌烟草机械有限责任公司专利代理服务（三次）-询比公告_交易公开_国家公共资源交易平台",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0101/20261124/0067be96c0f712104321878b80f3902be571.html",
-      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:gov.cn 烟草机械 招标公告",
-      "published": "2026-11-24",
-      "region": "",
-      "amount": "",
-      "snippet": "许昌烟草机械有限责任公司专利代理服务（三次）-询比公告_交易公开_国家公共资源交易平台 首页 > 交易公开 > 工程建设 许昌烟草机械有限责任公司专利代理服务（三次）-询比公告 招标项目编号：C1100005528016120001 信息来源： 中国烟草总公司采购交易平台 招标/资审公告 开标记录 交易结果公示 招标/资审文件澄清 许昌烟草机械有限责任公司专利代理服务（三次）-询比公告 2026-11-24 暂无数据 暂无数据 暂无数据",
-      "tags": [
-        "tobacco"
-      ],
-      "score": 4,
-      "priority": "Medium",
-      "opportunity_type": "Direct",
-      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
-      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "中优先",
-      "opportunity_type_zh": "直接匹配",
-      "tags_zh": [
-        "烟草系统"
-      ]
-    },
-    {
-      "id": 100002,
+      "id": 100001,
       "title": "中国烟草总公司四川省公司2027-2029年度审计服务中介机构入库采购项目-中标候选人公示_交易公开_国家公共资源交易平台",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
@@ -216,39 +244,11 @@
       "tags_zh": [
         "烟草系统"
       ]
-    },
-    {
-      "id": 100001,
-      "title": "浙江省烟草公司杭州市公司2026-2029年杭州烟草机动车维修采购项目-中标候选人公示_交易公开_国家公共资源交易平台",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0104/20261205/0067845524a44c5841c7aa6ea573a134d05c.html",
-      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
-      "published": "2026-11-06",
-      "region": "浙江省烟草公司杭州市",
-      "amount": "",
-      "snippet": "浙江省烟草公司杭州市公司2026-2029年杭州烟草机动车维修采购项目-中标候选人公示_交易公开_国家公共资源交易平台 首页 > 交易公开 > 工程建设 浙江省烟草公司杭州市公司2026-2029年杭州烟草机动车维修采购项目-中标候选人公示 招标项目编号：C1100005528014941001 信息来源： 中国烟草总公司采购交易平台 招标/资审公告 开标记录 交易结果公示 招标/资审文件澄清 浙江省烟草公司杭州市公司2026-2029年杭州烟草机动车维修采购项目-公开招标公告 2026-11-06 暂无数据 浙江省烟草公司杭州市公司2026-2029年杭州烟草机动车维修采购项目-中标候选人公示 2026-12-05 暂无数据",
-      "tags": [
-        "tobacco"
-      ],
-      "score": 4,
-      "priority": "Medium",
-      "opportunity_type": "Direct",
-      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
-      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "中优先",
-      "opportunity_type_zh": "直接匹配",
-      "tags_zh": [
-        "烟草系统"
-      ]
     }
   ],
   "watch_items": [
     {
-      "id": 100007,
+      "id": 100017,
       "title": "北京市公共资源交易服务平台 https://ggzyfw.beijing.gov.cn › jyxxcggg › 20261204 六所408座公厕维护费公共厕所服务采购项目公开招标公告",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
@@ -276,17 +276,17 @@
       ]
     },
     {
-      "id": 100008,
-      "title": "青羊区人民政府 https://www.cdqingyang.gov.cn › qycgj › tzgg 成都市青羊区综合行政执法局关于玉宇路移动公厕采购项目的比选公告",
+      "id": 100016,
+      "title": "金华市公共资源交易网 http://ggzyjy.jinhua.gov.cn › col › col1229641958 永康市环境卫生管理处2026年公厕零星改造项目招标公告",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
-      "source_url": "https://www.cdqingyang.gov.cn/qycgj/tzgg/2026-11/30/content_102f6cb33c484a22891f4f3dfcf27eb3.shtml",
+      "source_url": "http://ggzyjy.jinhua.gov.cn/col/col1229641958/zbggbzlm603/art/2026/art_c642b93e8d86492aa655d63e0b6b69d4.html",
       "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
       "query_keyword": "site:gov.cn 移动公厕 招标 公告",
       "published": "",
-      "region": "青羊区",
+      "region": "金华市",
       "amount": "",
-      "snippet": "青羊区人民政府 https://www.cdqingyang.gov.cn › qycgj › tzgg 成都市青羊区综合行政执法局关于玉宇路移动公厕采购项目的比选公告",
+      "snippet": "金华市公共资源交易网 http://ggzyjy.jinhua.gov.cn › col › col1229641958 永康市环境卫生管理处2026年公厕零星改造项目招标公告",
       "tags": [
         "adjacent-space"
       ],
@@ -304,7 +304,63 @@
       ]
     },
     {
-      "id": 100006,
+      "id": 100019,
+      "title": "纳雍县人民政府 https://www.gznayong.gov.cn › xwdt › tzgg 纳雍县乡村振兴篮球培训中心门口集装箱招租公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://www.gznayong.gov.cn/xwdt/tzgg/202611/t20261118_91115506.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "纳雍县",
+      "amount": "",
+      "snippet": "纳雍县人民政府 https://www.gznayong.gov.cn › xwdt › tzgg 纳雍县乡村振兴篮球培训中心门口集装箱招租公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100018,
+      "title": "浙江省公共资源交易服务平台 https://ggzy.zj.gov.cn › jyxxgk › 002001/002001001/20261112 宁波舟山港穿山港区0号集装箱泊位工程配套3台岸桥设备采购项目招标公...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://ggzy.zj.gov.cn/jyxxgk/002001/002001001/20261112/f2fd1d70-66dd-4d1f-9f16-27d1fdb2f3e7.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "浙江省",
+      "amount": "",
+      "snippet": "浙江省公共资源交易服务平台 https://ggzy.zj.gov.cn › jyxxgk › 002001/002001001/20261112 宁波舟山港穿山港区0号集装箱泊位工程配套3台岸桥设备采购项目招标公...",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100015,
       "title": "sjxq.yibin.gov.cn https://sjxq.yibin.gov.cn › zwgk › zxgkxx 罗龙街道办事处关于罗龙街道场镇移动公厕采购项目的招标结果公告",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
@@ -334,7 +390,7 @@
   ],
   "items": [
     {
-      "id": 100005,
+      "id": 100011,
       "title": "浙江省烟草公司杭州市公司2026年杭州烟草文明吸烟环境采购项目（健康精品线路）-中标候选人公示_交易公开_国家公共资源交易平台",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
@@ -364,7 +420,7 @@
       ]
     },
     {
-      "id": 100004,
+      "id": 100012,
       "title": "河南省烟草公司新乡市公司2026年新乡文明吸烟环境建设物资采购项目-中标候选人公示_交易公开_国家公共资源交易平台",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
@@ -394,24 +450,24 @@
       ]
     },
     {
-      "id": 100010,
-      "title": "许昌烟草机械有限责任公司专利代理服务（三次）-询比公告_交易公开_国家公共资源交易平台",
+      "id": 100004,
+      "title": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/11/30 山东省公共资源交易中心 招标公告 [招标计划]将军烟草集团有限公司招...",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
-      "source_url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0101/20261124/0067be96c0f712104321878b80f3902be571.html",
-      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:gov.cn 烟草机械 招标公告",
-      "published": "2026-11-24",
-      "region": "",
+      "source_url": "https://ggzyjyzx.shandong.gov.cn/art/2026/11/30/art_347674_11598048.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "2026/11/30",
+      "region": "山东省",
       "amount": "",
-      "snippet": "许昌烟草机械有限责任公司专利代理服务（三次）-询比公告_交易公开_国家公共资源交易平台 首页 > 交易公开 > 工程建设 许昌烟草机械有限责任公司专利代理服务（三次）-询比公告 招标项目编号：C1100005528016120001 信息来源： 中国烟草总公司采购交易平台 招标/资审公告 开标记录 交易结果公示 招标/资审文件澄清 许昌烟草机械有限责任公司专利代理服务（三次）-询比公告 2026-11-24 暂无数据 暂无数据 暂无数据",
+      "snippet": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/11/30 山东省公共资源交易中心 招标公告 [招标计划]将军烟草集团有限公司招...",
       "tags": [
         "tobacco"
       ],
       "score": 4,
       "priority": "Medium",
       "opportunity_type": "Direct",
-      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
       "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
       "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
       "source_name_zh": "Yahoo 公开检索补充源",
@@ -422,13 +478,125 @@
       ]
     },
     {
-      "id": 100001,
+      "id": 100005,
+      "title": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/12/1 [招标公告]山东中烟工业有限责任公司滕州卷烟厂国家级绿色工厂及省市...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://ggzyjyzx.shandong.gov.cn/art/2026/12/1/art_209903_11600541.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "山东省",
+      "amount": "",
+      "snippet": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/12/1 [招标公告]山东中烟工业有限责任公司滕州卷烟厂国家级绿色工厂及省市...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100008,
+      "title": "陕西中烟工业有限责任公司企业云平台运营与运维项目（2027）招标公告_交易公开_国家公共资源交易平台",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0101/20261130/00672908c9f89c01422288eecaf62040cc77.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 中国烟草 招标公告",
+      "published": "2026-11-30",
+      "region": "",
+      "amount": "",
+      "snippet": "陕西中烟工业有限责任公司企业云平台运营与运维项目（2027）招标公告_交易公开_国家公共资源交易平台 首页 > 交易公开 > 工程建设 陕西中烟工业有限责任公司企业云平台运营与运维项目（2027）招标公告 招标项目编号：C1100005528016557001 信息来源： 中国烟草总公司采购交易平台 招标/资审公告 开标记录 交易结果公示 招标/资审文件澄清 陕西中烟工业有限责任公司企业云平台运营与运维项目（2027）招标公告 2026-11-30 暂无数据 暂无数据 暂无数据",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100002,
+      "title": "贵州省烟草公司贵阳市公司2027年烤烟专用肥运输服务采购项目-中标候选人公示_交易公开_国家公共资源交易平台",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0104/20261124/0067e6c3052f945e49338f96d0dffd196bf9.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "2026-10-29",
+      "region": "贵州省烟草公司贵阳市",
+      "amount": "",
+      "snippet": "贵州省烟草公司贵阳市公司2027年烤烟专用肥运输服务采购项目-中标候选人公示_交易公开_国家公共资源交易平台 首页 > 交易公开 > 工程建设 贵州省烟草公司贵阳市公司2027年烤烟专用肥运输服务采购项目-中标候选人公示 招标项目编号：C1100005528014354001 信息来源： 中国烟草总公司采购交易平台 招标/资审公告 开标记录 交易结果公示 招标/资审文件澄清 贵州省烟草公司贵阳市公司2027年烤烟专用肥运输服务采购项目-公开招标公告 2026-10-29 暂无数据 贵州省烟草公司贵阳市公司2027年烤烟专用肥运输服务采购项目-中标候选人公示 2026-11-24 暂无数据",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100020,
+      "title": "浙江省烟草公司舟山市公司2027-2029年舟山烟草保安服务采购项目-中标候选人公示_交易公开_国家公共资源交易平台",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0104/20261126/00674e938705fd8e43618e43f1c464a99743.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E4%B8%93%E5%8D%96%E5%B1%80+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草专卖局 招标公告",
+      "published": "2026-10-28",
+      "region": "浙江省烟草公司舟山市",
+      "amount": "",
+      "snippet": "浙江省烟草公司舟山市公司2027-2029年舟山烟草保安服务采购项目-中标候选人公示_交易公开_国家公共资源交易平台 首页 > 交易公开 > 工程建设 浙江省烟草公司舟山市公司2027-2029年舟山烟草保安服务采购项目-中标候选人公示 招标项目编号：C1100005528014218001 信息来源： 中国烟草总公司采购交易平台 招标/资审公告 开标记录 交易结果公示 招标/资审文件澄清 浙江省烟草公司舟山市公司2027-2029年舟山烟草保安服务采购项目-公开招标公告 2026-10-28 暂无数据 浙江省烟草公司舟山市公司2027-2029年舟山烟草保安服务采购项目-中标候选人公示 2026-11-26 暂无数据",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草专卖局 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100007,
       "title": "浙江省烟草公司杭州市公司2026-2029年杭州烟草机动车维修采购项目-中标候选人公示_交易公开_国家公共资源交易平台",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
       "source_url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0104/20261205/0067845524a44c5841c7aa6ea573a134d05c.html",
-      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
       "published": "2026-11-06",
       "region": "浙江省烟草公司杭州市",
       "amount": "",
@@ -439,35 +607,7 @@
       "score": 4,
       "priority": "Medium",
       "opportunity_type": "Direct",
-      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
-      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "中优先",
-      "opportunity_type_zh": "直接匹配",
-      "tags_zh": [
-        "烟草系统"
-      ]
-    },
-    {
-      "id": 100003,
-      "title": "浙江省烟草公司嘉兴市公司2026年度嘉兴烟草全地区UPS电池更新采购项目-中标候选人公示_交易公开_国家公共资源交易平台",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0104/20261119/00677b23c8cc319a46159008fcfbf4c6d824.html",
-      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
-      "published": "2026-10-26",
-      "region": "浙江省烟草公司嘉兴市",
-      "amount": "",
-      "snippet": "浙江省烟草公司嘉兴市公司2026年度嘉兴烟草全地区UPS电池更新采购项目-中标候选人公示_交易公开_国家公共资源交易平台 首页 > 交易公开 > 工程建设 浙江省烟草公司嘉兴市公司2026年度嘉兴烟草全地区UPS电池更新采购项目-中标候选人公示 招标项目编号：C1100005528014059001 信息来源： 中国烟草总公司采购交易平台 招标/资审公告 开标记录 交易结果公示 招标/资审文件澄清 浙江省烟草公司嘉兴市公司2026年度嘉兴烟草全地区UPS电池更新采购项目-公开招标公告 2026-10-26 暂无数据 浙江省烟草公司嘉兴市公司2026年度嘉兴烟草全地区UPS电池更新采购项目-中标候选人公示 2026-11-19 暂无数据",
-      "tags": [
-        "tobacco"
-      ],
-      "score": 4,
-      "priority": "Medium",
-      "opportunity_type": "Direct",
-      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
       "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
       "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
       "source_name_zh": "Yahoo 公开检索补充源",
@@ -506,7 +646,7 @@
       ]
     },
     {
-      "id": 100002,
+      "id": 100001,
       "title": "中国烟草总公司四川省公司2027-2029年度审计服务中介机构入库采购项目-中标候选人公示_交易公开_国家公共资源交易平台",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
@@ -534,7 +674,7 @@
       ]
     },
     {
-      "id": 100009,
+      "id": 100022,
       "title": "上海新型烟草制品研究院有限公司2026年科研设备采购（第二批）【重新招标】-中标候选人公示_交易公开_国家公共资源交易平台",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
@@ -562,17 +702,73 @@
       ]
     },
     {
-      "id": 100008,
-      "title": "青羊区人民政府 https://www.cdqingyang.gov.cn › qycgj › tzgg 成都市青羊区综合行政执法局关于玉宇路移动公厕采购项目的比选公告",
+      "id": 100003,
+      "title": "上海新型烟草制品研究院有限公司2026年工作站电脑采购-中标候选人公示_交易公开_国家公共资源交易平台",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
-      "source_url": "https://www.cdqingyang.gov.cn/qycgj/tzgg/2026-11/30/content_102f6cb33c484a22891f4f3dfcf27eb3.shtml",
+      "source_url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0104/20261201/006771c1ce6f0d50457f9c5cc98481c6d1fe.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "2026-10-21",
+      "region": "",
+      "amount": "",
+      "snippet": "上海新型烟草制品研究院有限公司2026年工作站电脑采购-中标候选人公示_交易公开_国家公共资源交易平台 首页 > 交易公开 > 工程建设 上海新型烟草制品研究院有限公司2026年工作站电脑采购-中标候选人公示 招标项目编号：C1100005528013745001 信息来源： 中国烟草总公司采购交易平台 招标/资审公告 开标记录 交易结果公示 招标/资审文件澄清 上海新型烟草制品研究院有限公司2026年工作站电脑采购-公开招标公告 2026-10-21 暂无数据 上海新型烟草制品研究院有限公司2026年工作站电脑采购-中标候选人公示 2026-12-01 暂无数据",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100021,
+      "title": "pinghu.gov.cn https://www.pinghu.gov.cn › col › col1229406239 平湖市烟草专卖局公告 [2026]第247号",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://www.pinghu.gov.cn/col/col1229406239/art/2026/art_2679684ccc45957d32bf489199b0dc79.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E4%B8%93%E5%8D%96%E5%B1%80+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草专卖局 招标公告",
+      "published": "",
+      "region": "平湖市",
+      "amount": "",
+      "snippet": "pinghu.gov.cn https://www.pinghu.gov.cn › col › col1229406239 平湖市烟草专卖局公告 [2026]第247号",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Watch",
+      "opportunity_type": "Monitor",
+      "summary": "该公告命中业务关键词“site:gov.cn 烟草专卖局 招标公告”，但当前页面未明确体现招标、采购、中标或成交等采购动作词，暂列为监测情报，不建议直接购买标书。",
+      "sales_angle": "建议仅做关系线索跟踪，重点核实是否另有对应的采购公告、招标公告或中标结果页。",
+      "next_action": "打开原文确认是否存在关联采购项目编号、采购代理机构或同步发布的招标结果页。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "持续跟踪",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100016,
+      "title": "金华市公共资源交易网 http://ggzyjy.jinhua.gov.cn › col › col1229641958 永康市环境卫生管理处2026年公厕零星改造项目招标公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "http://ggzyjy.jinhua.gov.cn/col/col1229641958/zbggbzlm603/art/2026/art_c642b93e8d86492aa655d63e0b6b69d4.html",
       "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
       "query_keyword": "site:gov.cn 移动公厕 招标 公告",
       "published": "",
-      "region": "青羊区",
+      "region": "金华市",
       "amount": "",
-      "snippet": "青羊区人民政府 https://www.cdqingyang.gov.cn › qycgj › tzgg 成都市青羊区综合行政执法局关于玉宇路移动公厕采购项目的比选公告",
+      "snippet": "金华市公共资源交易网 http://ggzyjy.jinhua.gov.cn › col › col1229641958 永康市环境卫生管理处2026年公厕零星改造项目招标公告",
       "tags": [
         "adjacent-space"
       ],
@@ -590,7 +786,63 @@
       ]
     },
     {
-      "id": 100007,
+      "id": 100019,
+      "title": "纳雍县人民政府 https://www.gznayong.gov.cn › xwdt › tzgg 纳雍县乡村振兴篮球培训中心门口集装箱招租公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://www.gznayong.gov.cn/xwdt/tzgg/202611/t20261118_91115506.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "纳雍县",
+      "amount": "",
+      "snippet": "纳雍县人民政府 https://www.gznayong.gov.cn › xwdt › tzgg 纳雍县乡村振兴篮球培训中心门口集装箱招租公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100018,
+      "title": "浙江省公共资源交易服务平台 https://ggzy.zj.gov.cn › jyxxgk › 002001/002001001/20261112 宁波舟山港穿山港区0号集装箱泊位工程配套3台岸桥设备采购项目招标公...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://ggzy.zj.gov.cn/jyxxgk/002001/002001001/20261112/f2fd1d70-66dd-4d1f-9f16-27d1fdb2f3e7.html",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "浙江省",
+      "amount": "",
+      "snippet": "浙江省公共资源交易服务平台 https://ggzy.zj.gov.cn › jyxxgk › 002001/002001001/20261112 宁波舟山港穿山港区0号集装箱泊位工程配套3台岸桥设备采购项目招标公...",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100017,
       "title": "北京市公共资源交易服务平台 https://ggzyfw.beijing.gov.cn › jyxxcggg › 20261204 六所408座公厕维护费公共厕所服务采购项目公开招标公告",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
@@ -618,7 +870,7 @@
       ]
     },
     {
-      "id": 100006,
+      "id": 100015,
       "title": "sjxq.yibin.gov.cn https://sjxq.yibin.gov.cn › zwgk › zxgkxx 罗龙街道办事处关于罗龙街道场镇移动公厕采购项目的招标结果公告",
       "source_name": "Yahoo Search Fallback",
       "source_kind": "search-fallback",
