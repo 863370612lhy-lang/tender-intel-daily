@@ -1,31 +1,29 @@
 {
-  "generated_at": "2026-12-21 07:17 UTC",
-  "generated_at_local": "2026-12-21 15:17",
-  "report_date": "2026-12-21",
+  "generated_at": "2026-12-22 07:34 UTC",
+  "generated_at_local": "2026-12-22 15:34",
+  "report_date": "2026-12-22",
   "lookback_days": 7,
   "summary": {
-    "page_title": "招标雷达 Tender Radar",
-    "page_subtitle": "烟草吸烟空间与相邻模块化空间公开项目监测 / Public-source feed for smoking-space and adjacent-space projects.",
-    "overview": "本次共采集 4 条公开项目，优先跟进烟草系统与吸烟空间直接机会。 / 4 public notices collected; prioritize tobacco-system and smoking-space direct-fit opportunities first."
+    "page_title": "Daily Tender Radar",
+    "page_subtitle": "Public-source tender monitor completed with no collected notices.",
+    "overview": "No notices were collected in this run. Review source_health in latest.json to see whether the sources returned no matches or temporarily blocked automated access."
   },
   "stats": {
-    "total_items": 4,
+    "total_items": 0,
     "high_priority": 0,
     "medium_priority": 0,
     "direct_opportunities": 0,
-    "source_count": 1
+    "source_count": 0
   },
   "coverage": {
     "active_source_count": 2,
     "seed_source_count": 10,
-    "healthy_source_count": 1,
-    "error_source_count": 2,
+    "healthy_source_count": 0,
+    "error_source_count": 3,
     "official_query_count": 130,
     "fallback_query_count": 98
   },
-  "source_counts": {
-    "Yahoo Search Fallback": 4
-  },
+  "source_counts": {},
   "source_health": [
     {
       "name": "China Government Procurement",
@@ -53,12 +51,12 @@
       "name": "Yahoo Search Fallback",
       "kind": "search-fallback",
       "homepage": "https://search.yahoo.com/",
-      "status": "ok",
-      "success_count": 4,
-      "failure_count": 31,
-      "last_error": "该检索词本轮未从补充搜索源提取到有效公告，可继续扩大关键词和站点范围。",
+      "status": "error",
+      "success_count": 0,
+      "failure_count": 32,
+      "last_error": "官方检索接口返回服务器异常，疑似站点临时波动或触发访问限制，系统已自动切换补充检索。",
       "name_zh": "Yahoo 公开检索补充源",
-      "display_error": "本轮已成功提取部分结果，个别检索词未返回有效公告，系统已保留可用线索。"
+      "display_error": "站点访问存在异常：官方检索接口返回服务器异常，疑似站点临时波动或触发访问限制，系统已自动切换补充检索。"
     },
     {
       "name": "Bing Search Fallback",
@@ -73,232 +71,6 @@
     }
   ],
   "top_direct_items": [],
-  "watch_items": [
-    {
-      "id": 100001,
-      "title": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告 roblox",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RREHV50ihrxAIAFwhXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+roblox&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
-      "search_url": "https://search.yahoo.com/search?p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告",
-      "published": "",
-      "region": "",
-      "amount": "",
-      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
-      "tags": [
-        "adjacent-space"
-      ],
-      "score": 1,
-      "priority": "Watch",
-      "opportunity_type": "Adjacent",
-      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
-      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "观察",
-      "opportunity_type_zh": "邻近机会",
-      "tags_zh": [
-        "邻近空间"
-      ]
-    },
-    {
-      "id": 100002,
-      "title": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告 prehistoric",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RREHV50ihrxAIAGAhXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+prehistoric&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
-      "search_url": "https://search.yahoo.com/search?p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告",
-      "published": "",
-      "region": "",
-      "amount": "",
-      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
-      "tags": [
-        "adjacent-space"
-      ],
-      "score": 1,
-      "priority": "Watch",
-      "opportunity_type": "Adjacent",
-      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
-      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "观察",
-      "opportunity_type_zh": "邻近机会",
-      "tags_zh": [
-        "邻近空间"
-      ]
-    },
-    {
-      "id": 100000,
-      "title": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告 history",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RREHV50ihrxAIAFghXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+history&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
-      "search_url": "https://search.yahoo.com/search?p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告",
-      "published": "",
-      "region": "",
-      "amount": "",
-      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
-      "tags": [
-        "adjacent-space"
-      ],
-      "score": 1,
-      "priority": "Watch",
-      "opportunity_type": "Adjacent",
-      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
-      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "观察",
-      "opportunity_type_zh": "邻近机会",
-      "tags_zh": [
-        "邻近空间"
-      ]
-    },
-    {
-      "id": 100003,
-      "title": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告 book",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RREHV50ihrxAIAGQhXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+book&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
-      "search_url": "https://search.yahoo.com/search?p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告",
-      "published": "",
-      "region": "",
-      "amount": "",
-      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
-      "tags": [
-        "adjacent-space"
-      ],
-      "score": 1,
-      "priority": "Watch",
-      "opportunity_type": "Adjacent",
-      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
-      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "观察",
-      "opportunity_type_zh": "邻近机会",
-      "tags_zh": [
-        "邻近空间"
-      ]
-    }
-  ],
-  "items": [
-    {
-      "id": 100001,
-      "title": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告 roblox",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RREHV50ihrxAIAFwhXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+roblox&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
-      "search_url": "https://search.yahoo.com/search?p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告",
-      "published": "",
-      "region": "",
-      "amount": "",
-      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
-      "tags": [
-        "adjacent-space"
-      ],
-      "score": 1,
-      "priority": "Watch",
-      "opportunity_type": "Adjacent",
-      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
-      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "观察",
-      "opportunity_type_zh": "邻近机会",
-      "tags_zh": [
-        "邻近空间"
-      ]
-    },
-    {
-      "id": 100002,
-      "title": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告 prehistoric",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RREHV50ihrxAIAGAhXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+prehistoric&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
-      "search_url": "https://search.yahoo.com/search?p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告",
-      "published": "",
-      "region": "",
-      "amount": "",
-      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
-      "tags": [
-        "adjacent-space"
-      ],
-      "score": 1,
-      "priority": "Watch",
-      "opportunity_type": "Adjacent",
-      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
-      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "观察",
-      "opportunity_type_zh": "邻近机会",
-      "tags_zh": [
-        "邻近空间"
-      ]
-    },
-    {
-      "id": 100000,
-      "title": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告 history",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RREHV50ihrxAIAFghXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+history&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
-      "search_url": "https://search.yahoo.com/search?p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告",
-      "published": "",
-      "region": "",
-      "amount": "",
-      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
-      "tags": [
-        "adjacent-space"
-      ],
-      "score": 1,
-      "priority": "Watch",
-      "opportunity_type": "Adjacent",
-      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
-      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "观察",
-      "opportunity_type_zh": "邻近机会",
-      "tags_zh": [
-        "邻近空间"
-      ]
-    },
-    {
-      "id": 100003,
-      "title": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告 book",
-      "source_name": "Yahoo Search Fallback",
-      "source_kind": "search-fallback",
-      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RREHV50ihrxAIAGQhXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+book&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
-      "search_url": "https://search.yahoo.com/search?p=site%3Awhsggzy.wuhu.gov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
-      "query_keyword": "site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告",
-      "published": "",
-      "region": "",
-      "amount": "",
-      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
-      "tags": [
-        "adjacent-space"
-      ],
-      "score": 1,
-      "priority": "Watch",
-      "opportunity_type": "Adjacent",
-      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:whsggzy.wuhu.gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
-      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
-      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
-      "source_name_zh": "Yahoo 公开检索补充源",
-      "priority_zh": "观察",
-      "opportunity_type_zh": "邻近机会",
-      "tags_zh": [
-        "邻近空间"
-      ]
-    }
-  ]
+  "watch_items": [],
+  "items": []
 }
