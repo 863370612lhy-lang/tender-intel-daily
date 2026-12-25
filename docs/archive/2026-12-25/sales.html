@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>销售视图 Sales View | 招标雷达 Tender Radar</title>
+    <style>
+      :root { --bg:#f5f7fb; --panel:#ffffff; --line:#e4ebf3; --text:#112031; --muted:#637488; --gold:#f6cd87; --mint:#cffff0; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:linear-gradient(180deg,#eef3f8 0%,#f8fbff 100%); color:var(--text); font-family:"Segoe UI","Noto Sans SC",sans-serif; }
+      .shell { width:min(1180px,calc(100% - 28px)); margin:0 auto; padding:22px 0 42px; }
+      .quick-nav { margin-bottom:16px; display:flex; flex-wrap:wrap; gap:10px; }
+      .quick-link { display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:999px; border:1px solid var(--line); background:#fff; color:var(--text); text-decoration:none; font-size:13px; box-shadow:0 10px 24px rgba(15,24,36,.05); }
+      .hero { padding:28px; border-radius:28px; background:linear-gradient(140deg,#0c1520 0%,#132030 100%); color:#f7fbff; }
+      .hero h1 { margin:10px 0 10px; font-size:42px; }
+      .hero p { margin:0; color:#c8d3df; line-height:1.9; }
+      .grid { display:grid; gap:16px; margin-top:18px; }
+      .sales-card { padding:22px; border-radius:26px; background:var(--panel); border:1px solid var(--line); box-shadow:0 20px 50px rgba(15,24,36,.08); }
+      .sales-top { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+      .badge { display:inline-flex; padding:7px 10px; border-radius:999px; background:var(--gold); color:#08111a; font-size:12px; font-weight:700; }
+      .badge.soft { background:#eef3f8; color:var(--text); }
+      .source { color:var(--muted); font-size:12px; }
+      .sales-card h3 { margin:12px 0 10px; font-size:24px; line-height:1.45; }
+      .info-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin-top:12px; }
+      .info-grid div { padding:12px 14px; border-radius:16px; background:#f5f8fc; }
+      .info-grid span { display:block; color:var(--muted); font-size:12px; }
+      .info-grid strong { display:block; margin-top:6px; }
+      .sales-card p { color:var(--muted); line-height:1.85; }
+      .actions { margin-top:14px; }
+      .cta { display:inline-flex; padding:12px 16px; border-radius:999px; background:linear-gradient(135deg,#f6cd87,#fff0ca); color:#08111a; text-decoration:none; font-weight:700; }
+      .empty { padding:24px; border-radius:22px; border:1px dashed var(--line); color:var(--muted); text-align:center; background:#fff; }
+      @media (max-width:900px) { .info-grid { grid-template-columns:1fr 1fr; } }
+      @media (max-width:640px) { .info-grid { grid-template-columns:1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <div class="quick-nav">
+        <a class="quick-link" href="./index.html">总站 Main</a>
+        <a class="quick-link" href="./executive.html">老板页 Executive</a>
+        <a class="quick-link" href="./archive/index.html">历史归档 Archive</a>
+      </div>
+      <section class="hero">
+        <div style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#7ff1d1;font-weight:800;">销售视图 Sales View</div>
+        <h1>销售直跟线索板 Direct-Fit Lead Board</h1>
+        <p>本次共采集 80 条公开项目，优先跟进烟草系统与吸烟空间直接机会。 / 80 public notices collected; prioritize tobacco-system and smoking-space direct-fit opportunities first.</p>
+        <p style="margin-top:10px;">生成时间 Generated 2026-12-25 15:41 | 报告日期 Report date 2026-12-25</p>
+      </section>
+      <section class="grid"><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">高优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 文明吸烟环境 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>河南省烟草公司商丘市</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQOucXHi5r1AIAJaxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394071/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261214%2f0067c4cd649fbb8b4e6b9d71cbe833aef764.html/RK=0/RS=V0FKDnom2c2qqH2MHvHSBkoHyvg-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">高优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 文明吸烟环境 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>河南省烟草公司商丘市</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQQgUXHi5rtTkG7t5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394072/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261214%2f0067c4cd649fbb8b4e6b9d71cbe833aef764.html/RK=0/RS=iYWKtVpjNd6IIjrRKUvm.hgwEAk-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">高优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 文明吸烟环境 建设 项目</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>河南省烟草公司商丘市</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 建设 项目”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQqkAcHi5rngIAXXlXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394077/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261214%2f0067c4cd649fbb8b4e6b9d71cbe833aef764.html/RK=0/RS=mHGKOhaqZhq8zUXYdgrqSmMER7Q-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">高优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 文明吸烟环境 招标 i love you</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 文明吸烟环境 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG995XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&amp;q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+i+love+you&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">高优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 文明吸烟环境 招标 b b</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 文明吸烟环境 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG9d5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&amp;q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+b+b&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">高优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 文明吸烟环境 招标 adalah...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 文明吸烟环境 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG.d5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&amp;q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+adalah...&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">高优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 文明吸烟环境 招标 2121</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 文明吸烟环境 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG.95XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&amp;q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+2121&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">高优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 文明吸烟环境 招标 0000</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 文明吸烟环境 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG.N5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&amp;q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+0000&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">高优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 文明吸烟环境 招标 000</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 文明吸烟环境 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG.t5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&amp;q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+000&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">高优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 文明吸烟环境 招标 0.</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 文明吸烟环境 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG9t5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&amp;q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+0.&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/11/30 山东省公共资源交易中心 招标公告 [招标计划]将军烟草集团有限公司招...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>2026/11/30</strong></div>
+            <div><span>地区 Region</span><strong>山东省</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQWfEWHi5rtgIAtxdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394070/RO=10/RU=https%3a%2f%2fggzyjyzx.shandong.gov.cn%2fart%2f2026%2f11%2f30%2fart_347674_11598048.html/RK=0/RS=fsisX3L25zNlcKi8cexn4QTgzQc-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/11/30 山东省公共资源交易中心 招标公告 [招标计划]将军烟草集团有限公司招...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草机械 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>2026/11/30</strong></div>
+            <div><span>地区 Region</span><strong>山东省</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQs5UbHi5r8QIAdnVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394076/RO=10/RU=https%3a%2f%2fggzyjyzx.shandong.gov.cn%2fart%2f2026%2f11%2f30%2fart_347674_11598048.html/RK=0/RS=8Z.hQyrjXiDThJ0amM2Sk5346NM-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>贵州省公共资源交易云 https://ggzy.guizhou.gov.cn › tradeInfo › detailHtml 毕节市烟草公司大方县分公司雨冲烟叶收购点招标公告</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>贵州省</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQWfEWHi5rtgIAuxdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394070/RO=10/RU=https%3a%2f%2fggzy.guizhou.gov.cn%2ftradeInfo%2fdetailHtml%3fmetaId%3d1290552139315286016/RK=0/RS=KuW89k7kk5s73YFgOFGma6q1nMo-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/12/1 [招标公告]山东中烟工业有限责任公司滕州卷烟厂国家级绿色工厂及省市...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>山东省</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQWfEWHi5rtgIAuBdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394070/RO=10/RU=https%3a%2f%2fggzyjyzx.shandong.gov.cn%2fart%2f2026%2f12%2f1%2fart_209903_11600541.html/RK=0/RS=j7QMyYEBK94siaeyzDpvNq6ilOY-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 辽宁省烟草公司丹东市公司2026年绿化服务项目（三年）-公开招标公告_...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>辽宁省烟草公司丹东市</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQgUgVHi5rvQIAbyNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394069/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0101%2f20261218%2f00670f36326cf238441fa6acbe7274f20ec8.html/RK=0/RS=HVInxqA4YzE6iTt7mRoOyIuohAY-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司郑州市公司2026年全省物流设备维修维护服务采购项目一...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>河南省烟草公司郑州市</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQgUgVHi5rvQIAcCNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394069/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0101%2f20261207%2f0067a49b61c3d7b6444c8d42f72b0c66a8ac.html/RK=0/RS=ApR8x1HQaQa7ww4oH8ylhL_C7tg-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 云南省烟草公司大理州公司2026年物流设备备件采购项目（二次）招标公...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>云南省烟草公司大理州</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQgUgVHi5rvQIAbiNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394069/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0101%2f20261201%2f0067db5b76968034409fa32ed6e7dc26e953.html/RK=0/RS=zOmeYWa8mxYQLHHay0SoRNLgJ4c-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 云南省烟草公司大理州公司2026年物流设备备件采购项目（二次）招标公...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>云南省烟草公司大理州</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQWfEWHi5rtgIAthdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394070/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0101%2f20261201%2f0067db5b76968034409fa32ed6e7dc26e953.html/RK=0/RS=OdYOLe3Vy85YnypDtzhFFK9Xzmw-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 上海烟草集团奉贤烟草有限公司2026年物流设备备品备件采购项目-询比公...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQgUgVHi5rvQIAcSNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394069/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0101%2f20261204%2f00679f5aae34b65f416fa0f4b713a9d06417.html/RK=0/RS=enw6HC8PRcuMIw1YNsxbA9TW4qE-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 上海新型烟草制品研究院有限公司2026年科研设备采购（第二批）【重新...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草机械 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://rd.search.yahoo.com/_ylt=A2RQs5UbHi5r8QIAe3VXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394076/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261130%2f00675cccee242fad4961938fc28caebb73a3.html/RK=0/RS=cmJJ9.owDsNj1mf0wVVASV4Oje0-" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:tobacco.gov.cn 中国烟草 招标公告 youtube</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:tobacco.gov.cn 中国烟草 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAgkpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+youtube&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:tobacco.gov.cn 中国烟草 招标公告 video</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:tobacco.gov.cn 中国烟草 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAfkpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+video&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:tobacco.gov.cn 中国烟草 招标公告 today</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:tobacco.gov.cn 中国烟草 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAgEpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+today&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:tobacco.gov.cn 中国烟草 招标公告 time</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:tobacco.gov.cn 中国烟草 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAgUpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+time&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:tobacco.gov.cn 中国烟草 招标公告 key</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:tobacco.gov.cn 中国烟草 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAhUpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzgEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+key&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:tobacco.gov.cn 中国烟草 招标公告 house</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:tobacco.gov.cn 中国烟草 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAf0pXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+house&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:tobacco.gov.cn 中国烟草 招标公告 history</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:tobacco.gov.cn 中国烟草 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAhEpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+history&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:tobacco.gov.cn 中国烟草 招标公告 b</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:tobacco.gov.cn 中国烟草 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAg0pXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+b&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草机械 招标公告 x</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草机械 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAhHVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzgEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+x&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草机械 招标公告 c</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草机械 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAgnVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+c&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草机械 招标公告 b b</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草机械 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAfXVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+b+b&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草机械 招标公告 1</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草机械 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAf3VXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+1&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草机械 招标公告 0000</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草机械 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAgHVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+0000&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草机械 招标公告 000</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草机械 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAg3VXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+000&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草机械 招标公告 00</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草机械 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAgXVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+00&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草机械 招标公告 0.</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草机械 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAfnVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+0.&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草公司 招标公告 x</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAwBdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+x&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草公司 招标公告 h</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAwhdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+h&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草公司 招标公告 c</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAvxdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+c&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草公司 招标公告 b b</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAvRdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+b+b&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草公司 招标公告 1</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAwRdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+1&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草公司 招标公告 0000</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAwxdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+0000&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草公司 招标公告 00</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAxBdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzgEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+00&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:gov.cn 烟草公司 招标公告 0.</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAvhdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+0.&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 烟草公司 招标公告 youtube</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAdyNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+youtube&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 烟草公司 招标公告 year</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAeiNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+year&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 烟草公司 招标公告 video</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAeyNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+video&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 烟草公司 招标公告 time</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAeSNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+time&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 烟草公司 招标公告 roblox</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAdiNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+roblox&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 烟草公司 招标公告 history</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAdSNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+history&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 烟草公司 招标公告 ed</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 烟草公司 招标公告</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAeCNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&amp;q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+ed&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 吸烟室 招标 x</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 吸烟室 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIAALRXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&amp;q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+x&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 吸烟室 招标 i love you</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 吸烟室 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIA_7NXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&amp;q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+i+love+you&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 吸烟室 招标 c</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 吸烟室 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIAA7RXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&amp;q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+c&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 吸烟室 招标 b b</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 吸烟室 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIA_bNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&amp;q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+b+b&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 吸烟室 招标 adalah...</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 吸烟室 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIAArRXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&amp;q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+adalah...&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 吸烟室 招标 0000</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 吸烟室 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIAAbRXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&amp;q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+0000&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 吸烟室 招标 000</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 吸烟室 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIABLRXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzgEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&amp;q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+000&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article><article class="sales-card">
+          <div class="sales-top">
+            <span class="badge">中优先</span>
+            <span class="badge soft">直接匹配</span>
+            <span class="source">Yahoo 公开检索补充源</span>
+          </div>
+          <h3>site:ggzy.gov.cn 吸烟室 招标 0.</h3>
+          <div class="info-grid">
+            <div><span>关键词 Keyword</span><strong>site:ggzy.gov.cn 吸烟室 招标</strong></div>
+            <div><span>发布日期 Published</span><strong>未标注</strong></div>
+            <div><span>地区 Region</span><strong>未标注</strong></div>
+            <div><span>金额 Amount</span><strong>未标注</strong></div>
+          </div>
+          <p>该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。</p>
+          <p><strong>销售建议 Sales angle:</strong> 建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。</p>
+          <p><strong>下一步动作 Next action:</strong> 先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。</p>
+          <div class="actions">
+            <a class="cta" href="https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIA_rNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&amp;p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&amp;q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+0.&amp;fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0" target="_blank" rel="noreferrer">查看原文 Open notice</a>
+          </div>
+        </article></section>
+    </div>
+  </body>
+</html>

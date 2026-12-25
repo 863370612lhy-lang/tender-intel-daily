@@ -1,0 +1,2761 @@
+{
+  "generated_at": "2026-12-25 07:41 UTC",
+  "generated_at_local": "2026-12-25 15:41",
+  "report_date": "2026-12-25",
+  "lookback_days": 7,
+  "summary": {
+    "page_title": "招标雷达 Tender Radar",
+    "page_subtitle": "烟草吸烟空间与相邻模块化空间公开项目监测 / Public-source feed for smoking-space and adjacent-space projects.",
+    "overview": "本次共采集 80 条公开项目，优先跟进烟草系统与吸烟空间直接机会。 / 80 public notices collected; prioritize tobacco-system and smoking-space direct-fit opportunities first."
+  },
+  "stats": {
+    "total_items": 80,
+    "high_priority": 10,
+    "medium_priority": 49,
+    "direct_opportunities": 59,
+    "source_count": 1
+  },
+  "coverage": {
+    "active_source_count": 2,
+    "seed_source_count": 10,
+    "healthy_source_count": 1,
+    "error_source_count": 2,
+    "official_query_count": 130,
+    "fallback_query_count": 98
+  },
+  "source_counts": {
+    "Yahoo Search Fallback": 80
+  },
+  "source_health": [
+    {
+      "name": "China Government Procurement",
+      "kind": "official",
+      "homepage": "https://www.ccgp.gov.cn/",
+      "status": "unknown",
+      "success_count": 0,
+      "failure_count": 0,
+      "last_error": "",
+      "name_zh": "中国政府采购网",
+      "display_error": ""
+    },
+    {
+      "name": "National Public Resource Trading Platform",
+      "kind": "official",
+      "homepage": "https://deal.ggzy.gov.cn/ds/deal/dealList.jsp",
+      "status": "error",
+      "success_count": 0,
+      "failure_count": 65,
+      "last_error": "站点访问存在异常：HTTPSConnectionPool(host='deal.ggzy.gov.cn', port=443): Max retries exceeded wit",
+      "name_zh": "全国公共资源交易平台",
+      "display_error": "站点访问存在异常：站点访问存在异常：HTTPSConnectionPool(host='deal.ggzy.gov.cn', port=443): Max retries exc"
+    },
+    {
+      "name": "Yahoo Search Fallback",
+      "kind": "search-fallback",
+      "homepage": "https://search.yahoo.com/",
+      "status": "ok",
+      "success_count": 80,
+      "failure_count": 22,
+      "last_error": "官方检索接口返回服务器异常，疑似站点临时波动或触发访问限制，系统已自动切换补充检索。",
+      "name_zh": "Yahoo 公开检索补充源",
+      "display_error": "本轮已成功提取部分结果，个别检索词未返回有效公告，系统已保留可用线索。"
+    },
+    {
+      "name": "Bing Search Fallback",
+      "kind": "search-fallback",
+      "homepage": "https://www.bing.com/",
+      "status": "error",
+      "success_count": 0,
+      "failure_count": 32,
+      "last_error": "该检索词本轮未从补充搜索源提取到有效公告，可继续扩大关键词和站点范围。",
+      "name_zh": "Bing 公开检索补充源",
+      "display_error": "站点访问存在异常：该检索词本轮未从补充搜索源提取到有效公告，可继续扩大关键词和站点范围。"
+    }
+  ],
+  "top_direct_items": [
+    {
+      "id": 100023,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQOucXHi5r1AIAJaxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394071/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261214%2f0067c4cd649fbb8b4e6b9d71cbe833aef764.html/RK=0/RS=V0FKDnom2c2qqH2MHvHSBkoHyvg-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "河南省烟草公司商丘市",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100024,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQQgUXHi5rtTkG7t5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394072/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261214%2f0067c4cd649fbb8b4e6b9d71cbe833aef764.html/RK=0/RS=iYWKtVpjNd6IIjrRKUvm.hgwEAk-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "河南省烟草公司商丘市",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100071,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQqkAcHi5rngIAXXlXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394077/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261214%2f0067c4cd649fbb8b4e6b9d71cbe833aef764.html/RK=0/RS=mHGKOhaqZhq8zUXYdgrqSmMER7Q-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E5%BB%BA%E8%AE%BE+%E9%A1%B9%E7%9B%AE&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 建设 项目",
+      "published": "",
+      "region": "河南省烟草公司商丘市",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 建设 项目”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100029,
+      "title": "site:gov.cn 文明吸烟环境 招标 i love you",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG995XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+i+love+you&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100025,
+      "title": "site:gov.cn 文明吸烟环境 招标 b b",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG9d5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+b+b&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100026,
+      "title": "site:gov.cn 文明吸烟环境 招标 adalah...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG.d5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+adalah...&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    }
+  ],
+  "watch_items": [
+    {
+      "id": 100041,
+      "title": "青羊区人民政府 https://www.cdqingyang.gov.cn › qycgj › tzgg 成都市青羊区综合行政执法局关于玉宇路移动公厕采购项目的比选公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQbtYZHi5rogIA5oxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394074/RO=10/RU=https%3a%2f%2fwww.cdqingyang.gov.cn%2fqycgj%2ftzgg%2f2026-11%2f30%2fcontent_102f6cb33c484a22891f4f3dfcf27eb3.shtml/RK=0/RS=d7RO2eRk_tHCv8NosxIAd7dyvOU-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "青羊区",
+      "amount": "",
+      "snippet": "青羊区人民政府 https://www.cdqingyang.gov.cn › qycgj › tzgg 成都市青羊区综合行政执法局关于玉宇路移动公厕采购项目的比选公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100052,
+      "title": "蚌埠市公共资源交易中心 https://ggzy.bengbu.gov.cn › xeyxxmxx › 012001 蚌埠市公共资源交易中心--集装箱采购项目（三次）采购公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQkjMaHi5rowIA_QtXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394075/RO=10/RU=https%3a%2f%2fggzy.bengbu.gov.cn%2fxeyxxmxx%2f012001%2f012001001%2f20261218%2f5ac3a74c-cf7d-4819-a226-a7926530b5c1.html/RK=0/RS=UH8Rt.sLiKmKilPSLVdMnWPE1Rs-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "蚌埠市",
+      "amount": "",
+      "snippet": "蚌埠市公共资源交易中心 https://ggzy.bengbu.gov.cn › xeyxxmxx › 012001 蚌埠市公共资源交易中心--集装箱采购项目（三次）采购公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100043,
+      "title": "北京市公共资源交易服务平台 https://ggzyfw.beijing.gov.cn › jyxxcggg › 20261223 环卫中心公共厕所运行保洁服务项目（第6包）公开招标公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQbtYZHi5rogIA6oxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394074/RO=10/RU=https%3a%2f%2fggzyfw.beijing.gov.cn%2fjyxxcggg%2f20261223%2f5848658.html/RK=0/RS=L8fEkBoQrlRWhhSzW6GaiUKLYS4-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "北京市",
+      "amount": "",
+      "snippet": "北京市公共资源交易服务平台 https://ggzyfw.beijing.gov.cn › jyxxcggg › 20261223 环卫中心公共厕所运行保洁服务项目（第6包）公开招标公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100042,
+      "title": "北京市公共资源交易服务平台 https://ggzyfw.beijing.gov.cn › jyxxcggg › 20261202 七所公厕维护费公共厕所服务采购项目公开招标公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQbtYZHi5rogIA6YxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394074/RO=10/RU=https%3a%2f%2fggzyfw.beijing.gov.cn%2fjyxxcggg%2f20261202%2f5809434.html/RK=0/RS=YyaOm.IObr1uIphOf5bgyabfSq0-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "北京市",
+      "amount": "",
+      "snippet": "北京市公共资源交易服务平台 https://ggzyfw.beijing.gov.cn › jyxxcggg › 20261202 七所公厕维护费公共厕所服务采购项目公开招标公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100058,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 x",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIACwxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+x&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100059,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 g",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIACAxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+g&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100056,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 c",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIACgxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+c&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100053,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 b b",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIABQxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+b+b&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": 100023,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQOucXHi5r1AIAJaxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394071/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261214%2f0067c4cd649fbb8b4e6b9d71cbe833aef764.html/RK=0/RS=V0FKDnom2c2qqH2MHvHSBkoHyvg-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "河南省烟草公司商丘市",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100024,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQQgUXHi5rtTkG7t5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394072/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261214%2f0067c4cd649fbb8b4e6b9d71cbe833aef764.html/RK=0/RS=iYWKtVpjNd6IIjrRKUvm.hgwEAk-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "河南省烟草公司商丘市",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100071,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQqkAcHi5rngIAXXlXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394077/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261214%2f0067c4cd649fbb8b4e6b9d71cbe833aef764.html/RK=0/RS=mHGKOhaqZhq8zUXYdgrqSmMER7Q-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E5%BB%BA%E8%AE%BE+%E9%A1%B9%E7%9B%AE&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 建设 项目",
+      "published": "",
+      "region": "河南省烟草公司商丘市",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司商丘市公司2026年商丘文明吸烟环境建设物资采购项目-中...",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 建设 项目”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100029,
+      "title": "site:gov.cn 文明吸烟环境 招标 i love you",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG995XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+i+love+you&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100025,
+      "title": "site:gov.cn 文明吸烟环境 招标 b b",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG9d5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+b+b&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100026,
+      "title": "site:gov.cn 文明吸烟环境 招标 adalah...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG.d5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+adalah...&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100030,
+      "title": "site:gov.cn 文明吸烟环境 招标 2121",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG.95XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+2121&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100031,
+      "title": "site:gov.cn 文明吸烟环境 招标 0000",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG.N5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+0000&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100028,
+      "title": "site:gov.cn 文明吸烟环境 招标 000",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG.t5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+000&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100027,
+      "title": "site:gov.cn 文明吸烟环境 招标 0.",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQQgUXHi5rtTkG9t5XNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&q=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87+0.&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E6%96%87%E6%98%8E%E5%90%B8%E7%83%9F%E7%8E%AF%E5%A2%83+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 文明吸烟环境 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-environment"
+      ],
+      "score": 7,
+      "priority": "High",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 文明吸烟环境 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "高优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "文明吸烟环境"
+      ]
+    },
+    {
+      "id": 100038,
+      "title": "site:ggzy.gov.cn 吸烟室 招标 x",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIAALRXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+x&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 吸烟室 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-space"
+      ],
+      "score": 6,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "吸烟室/吸烟亭"
+      ]
+    },
+    {
+      "id": 100036,
+      "title": "site:ggzy.gov.cn 吸烟室 招标 i love you",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIA_7NXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+i+love+you&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 吸烟室 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-space"
+      ],
+      "score": 6,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "吸烟室/吸烟亭"
+      ]
+    },
+    {
+      "id": 100037,
+      "title": "site:ggzy.gov.cn 吸烟室 招标 c",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIAA7RXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+c&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 吸烟室 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-space"
+      ],
+      "score": 6,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "吸烟室/吸烟亭"
+      ]
+    },
+    {
+      "id": 100032,
+      "title": "site:ggzy.gov.cn 吸烟室 招标 b b",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIA_bNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+b+b&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 吸烟室 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-space"
+      ],
+      "score": 6,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "吸烟室/吸烟亭"
+      ]
+    },
+    {
+      "id": 100035,
+      "title": "site:ggzy.gov.cn 吸烟室 招标 adalah...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIAArRXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+adalah...&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 吸烟室 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-space"
+      ],
+      "score": 6,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "吸烟室/吸烟亭"
+      ]
+    },
+    {
+      "id": 100033,
+      "title": "site:ggzy.gov.cn 吸烟室 招标 0000",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIAAbRXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+0000&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 吸烟室 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-space"
+      ],
+      "score": 6,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "吸烟室/吸烟亭"
+      ]
+    },
+    {
+      "id": 100039,
+      "title": "site:ggzy.gov.cn 吸烟室 招标 000",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIABLRXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzgEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+000&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 吸烟室 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-space"
+      ],
+      "score": 6,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "吸烟室/吸烟亭"
+      ]
+    },
+    {
+      "id": 100034,
+      "title": "site:ggzy.gov.cn 吸烟室 招标 0.",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQZb0YHi5r8AIA_rNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&q=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87+0.&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E5%90%B8%E7%83%9F%E5%AE%A4+%E6%8B%9B%E6%A0%87&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 吸烟室 招标",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco",
+        "smoking-space"
+      ],
+      "score": 6,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 吸烟室 招标”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统",
+        "吸烟室/吸烟亭"
+      ]
+    },
+    {
+      "id": 100012,
+      "title": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/11/30 山东省公共资源交易中心 招标公告 [招标计划]将军烟草集团有限公司招...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQWfEWHi5rtgIAtxdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394070/RO=10/RU=https%3a%2f%2fggzyjyzx.shandong.gov.cn%2fart%2f2026%2f11%2f30%2fart_347674_11598048.html/RK=0/RS=fsisX3L25zNlcKi8cexn4QTgzQc-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "2026/11/30",
+      "region": "山东省",
+      "amount": "",
+      "snippet": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/11/30 山东省公共资源交易中心 招标公告 [招标计划]将军烟草集团有限公司招...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100061,
+      "title": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/11/30 山东省公共资源交易中心 招标公告 [招标计划]将军烟草集团有限公司招...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQs5UbHi5r8QIAdnVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394076/RO=10/RU=https%3a%2f%2fggzyjyzx.shandong.gov.cn%2fart%2f2026%2f11%2f30%2fart_347674_11598048.html/RK=0/RS=8Z.hQyrjXiDThJ0amM2Sk5346NM-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草机械 招标公告",
+      "published": "2026/11/30",
+      "region": "山东省",
+      "amount": "",
+      "snippet": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/11/30 山东省公共资源交易中心 招标公告 [招标计划]将军烟草集团有限公司招...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100014,
+      "title": "贵州省公共资源交易云 https://ggzy.guizhou.gov.cn › tradeInfo › detailHtml 毕节市烟草公司大方县分公司雨冲烟叶收购点招标公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQWfEWHi5rtgIAuxdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394070/RO=10/RU=https%3a%2f%2fggzy.guizhou.gov.cn%2ftradeInfo%2fdetailHtml%3fmetaId%3d1290552139315286016/RK=0/RS=KuW89k7kk5s73YFgOFGma6q1nMo-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "贵州省",
+      "amount": "",
+      "snippet": "贵州省公共资源交易云 https://ggzy.guizhou.gov.cn › tradeInfo › detailHtml 毕节市烟草公司大方县分公司雨冲烟叶收购点招标公告",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100013,
+      "title": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/12/1 [招标公告]山东中烟工业有限责任公司滕州卷烟厂国家级绿色工厂及省市...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQWfEWHi5rtgIAuBdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394070/RO=10/RU=https%3a%2f%2fggzyjyzx.shandong.gov.cn%2fart%2f2026%2f12%2f1%2fart_209903_11600541.html/RK=0/RS=j7QMyYEBK94siaeyzDpvNq6ilOY-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "山东省",
+      "amount": "",
+      "snippet": "山东省政府采购网 https://ggzyjyzx.shandong.gov.cn › art › 2026/12/1 [招标公告]山东中烟工业有限责任公司滕州卷烟厂国家级绿色工厂及省市...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100001,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 辽宁省烟草公司丹东市公司2026年绿化服务项目（三年）-公开招标公告_...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQgUgVHi5rvQIAbyNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394069/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0101%2f20261218%2f00670f36326cf238441fa6acbe7274f20ec8.html/RK=0/RS=HVInxqA4YzE6iTt7mRoOyIuohAY-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "辽宁省烟草公司丹东市",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 辽宁省烟草公司丹东市公司2026年绿化服务项目（三年）-公开招标公告_...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100002,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司郑州市公司2026年全省物流设备维修维护服务采购项目一...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQgUgVHi5rvQIAcCNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394069/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0101%2f20261207%2f0067a49b61c3d7b6444c8d42f72b0c66a8ac.html/RK=0/RS=ApR8x1HQaQa7ww4oH8ylhL_C7tg-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "河南省烟草公司郑州市",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 河南省烟草公司郑州市公司2026年全省物流设备维修维护服务采购项目一...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100000,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 云南省烟草公司大理州公司2026年物流设备备件采购项目（二次）招标公...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQgUgVHi5rvQIAbiNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394069/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0101%2f20261201%2f0067db5b76968034409fa32ed6e7dc26e953.html/RK=0/RS=zOmeYWa8mxYQLHHay0SoRNLgJ4c-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "云南省烟草公司大理州",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 云南省烟草公司大理州公司2026年物流设备备件采购项目（二次）招标公...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100011,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 云南省烟草公司大理州公司2026年物流设备备件采购项目（二次）招标公...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQWfEWHi5rtgIAthdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394070/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0101%2f20261201%2f0067db5b76968034409fa32ed6e7dc26e953.html/RK=0/RS=OdYOLe3Vy85YnypDtzhFFK9Xzmw-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "云南省烟草公司大理州",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 云南省烟草公司大理州公司2026年物流设备备件采购项目（二次）招标公...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100003,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 上海烟草集团奉贤烟草有限公司2026年物流设备备品备件采购项目-询比公...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQgUgVHi5rvQIAcSNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394069/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0101%2f20261204%2f00679f5aae34b65f416fa0f4b713a9d06417.html/RK=0/RS=enw6HC8PRcuMIw1YNsxbA9TW4qE-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 上海烟草集团奉贤烟草有限公司2026年物流设备备品备件采购项目-询比公...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100062,
+      "title": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 上海新型烟草制品研究院有限公司2026年科研设备采购（第二批）【重新...",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQs5UbHi5r8QIAe3VXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394076/RO=10/RU=https%3a%2f%2fwww.ggzy.gov.cn%2finformation%2fdeal%2fhtml%2fa%2f0067%2f0104%2f20261130%2f00675cccee242fad4961938fc28caebb73a3.html/RK=0/RS=cmJJ9.owDsNj1mf0wVVASV4Oje0-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草机械 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "全国公共资源交易平台 https://www.ggzy.gov.cn › information › deal 上海新型烟草制品研究院有限公司2026年科研设备采购（第二批）【重新...",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100073,
+      "title": "site:tobacco.gov.cn 中国烟草 招标公告 youtube",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAgkpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+youtube&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:tobacco.gov.cn 中国烟草 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100072,
+      "title": "site:tobacco.gov.cn 中国烟草 招标公告 video",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAfkpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+video&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:tobacco.gov.cn 中国烟草 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100076,
+      "title": "site:tobacco.gov.cn 中国烟草 招标公告 today",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAgEpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+today&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:tobacco.gov.cn 中国烟草 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100078,
+      "title": "site:tobacco.gov.cn 中国烟草 招标公告 time",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAgUpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+time&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:tobacco.gov.cn 中国烟草 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100079,
+      "title": "site:tobacco.gov.cn 中国烟草 招标公告 key",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAhUpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzgEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+key&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:tobacco.gov.cn 中国烟草 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100074,
+      "title": "site:tobacco.gov.cn 中国烟草 招标公告 house",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAf0pXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+house&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:tobacco.gov.cn 中国烟草 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100077,
+      "title": "site:tobacco.gov.cn 中国烟草 招标公告 history",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAhEpXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+history&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:tobacco.gov.cn 中国烟草 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100075,
+      "title": "site:tobacco.gov.cn 中国烟草 招标公告 b",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQBckhHi5rnwIAg0pXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+b&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Atobacco.gov.cn+%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8D%89+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:tobacco.gov.cn 中国烟草 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:tobacco.gov.cn 中国烟草 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100070,
+      "title": "site:gov.cn 烟草机械 招标公告 x",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAhHVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzgEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+x&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草机械 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100066,
+      "title": "site:gov.cn 烟草机械 招标公告 c",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAgnVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+c&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草机械 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100063,
+      "title": "site:gov.cn 烟草机械 招标公告 b b",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAfXVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+b+b&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草机械 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100067,
+      "title": "site:gov.cn 烟草机械 招标公告 1",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAf3VXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+1&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草机械 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100069,
+      "title": "site:gov.cn 烟草机械 招标公告 0000",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAgHVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+0000&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草机械 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100068,
+      "title": "site:gov.cn 烟草机械 招标公告 000",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAg3VXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+000&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草机械 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100064,
+      "title": "site:gov.cn 烟草机械 招标公告 00",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAgXVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+00&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草机械 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100065,
+      "title": "site:gov.cn 烟草机械 招标公告 0.",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQs5UbHi5r8QIAfnVXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+0.&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E6%9C%BA%E6%A2%B0+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草机械 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草机械 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100021,
+      "title": "site:gov.cn 烟草公司 招标公告 x",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAwBdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+x&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100018,
+      "title": "site:gov.cn 烟草公司 招标公告 h",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAwhdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+h&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100019,
+      "title": "site:gov.cn 烟草公司 招标公告 c",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAvxdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+c&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100015,
+      "title": "site:gov.cn 烟草公司 招标公告 b b",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAvRdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+b+b&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100016,
+      "title": "site:gov.cn 烟草公司 招标公告 1",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAwRdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+1&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100020,
+      "title": "site:gov.cn 烟草公司 招标公告 0000",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAwxdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+0000&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100022,
+      "title": "site:gov.cn 烟草公司 招标公告 00",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAxBdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzgEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+00&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100017,
+      "title": "site:gov.cn 烟草公司 招标公告 0.",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQWfEWHi5rtgIAvhdXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+0.&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100008,
+      "title": "site:ggzy.gov.cn 烟草公司 招标公告 youtube",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAdyNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+youtube&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100007,
+      "title": "site:ggzy.gov.cn 烟草公司 招标公告 year",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAeiNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+year&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100009,
+      "title": "site:ggzy.gov.cn 烟草公司 招标公告 video",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAeyNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+video&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100005,
+      "title": "site:ggzy.gov.cn 烟草公司 招标公告 time",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAeSNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+time&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100006,
+      "title": "site:ggzy.gov.cn 烟草公司 招标公告 roblox",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAdiNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+roblox&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100004,
+      "title": "site:ggzy.gov.cn 烟草公司 招标公告 history",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAdSNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+history&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100010,
+      "title": "site:ggzy.gov.cn 烟草公司 招标公告 ed",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQgUgVHi5rvQIAeCNXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&q=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A+ed&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Aggzy.gov.cn+%E7%83%9F%E8%8D%89%E5%85%AC%E5%8F%B8+%E6%8B%9B%E6%A0%87%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:ggzy.gov.cn 烟草公司 招标公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "tobacco"
+      ],
+      "score": 4,
+      "priority": "Medium",
+      "opportunity_type": "Direct",
+      "summary": "该项目与烟草系统采购直接相关，命中检索词“site:ggzy.gov.cn 烟草公司 招标公告”。建议优先核对采购范围、报名截止时间、标书获取方式和投标资格要求。",
+      "sales_angle": "建议当天联系采购代理与业主单位，优先判断是否属于烟草系统年度集采或专项建设采购。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "中优先",
+      "opportunity_type_zh": "直接匹配",
+      "tags_zh": [
+        "烟草系统"
+      ]
+    },
+    {
+      "id": 100041,
+      "title": "青羊区人民政府 https://www.cdqingyang.gov.cn › qycgj › tzgg 成都市青羊区综合行政执法局关于玉宇路移动公厕采购项目的比选公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQbtYZHi5rogIA5oxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394074/RO=10/RU=https%3a%2f%2fwww.cdqingyang.gov.cn%2fqycgj%2ftzgg%2f2026-11%2f30%2fcontent_102f6cb33c484a22891f4f3dfcf27eb3.shtml/RK=0/RS=d7RO2eRk_tHCv8NosxIAd7dyvOU-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "青羊区",
+      "amount": "",
+      "snippet": "青羊区人民政府 https://www.cdqingyang.gov.cn › qycgj › tzgg 成都市青羊区综合行政执法局关于玉宇路移动公厕采购项目的比选公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100052,
+      "title": "蚌埠市公共资源交易中心 https://ggzy.bengbu.gov.cn › xeyxxmxx › 012001 蚌埠市公共资源交易中心--集装箱采购项目（三次）采购公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQkjMaHi5rowIA_QtXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394075/RO=10/RU=https%3a%2f%2fggzy.bengbu.gov.cn%2fxeyxxmxx%2f012001%2f012001001%2f20261218%2f5ac3a74c-cf7d-4819-a226-a7926530b5c1.html/RK=0/RS=UH8Rt.sLiKmKilPSLVdMnWPE1Rs-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "蚌埠市",
+      "amount": "",
+      "snippet": "蚌埠市公共资源交易中心 https://ggzy.bengbu.gov.cn › xeyxxmxx › 012001 蚌埠市公共资源交易中心--集装箱采购项目（三次）采购公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100043,
+      "title": "北京市公共资源交易服务平台 https://ggzyfw.beijing.gov.cn › jyxxcggg › 20261223 环卫中心公共厕所运行保洁服务项目（第6包）公开招标公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQbtYZHi5rogIA6oxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394074/RO=10/RU=https%3a%2f%2fggzyfw.beijing.gov.cn%2fjyxxcggg%2f20261223%2f5848658.html/RK=0/RS=L8fEkBoQrlRWhhSzW6GaiUKLYS4-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "北京市",
+      "amount": "",
+      "snippet": "北京市公共资源交易服务平台 https://ggzyfw.beijing.gov.cn › jyxxcggg › 20261223 环卫中心公共厕所运行保洁服务项目（第6包）公开招标公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100042,
+      "title": "北京市公共资源交易服务平台 https://ggzyfw.beijing.gov.cn › jyxxcggg › 20261202 七所公厕维护费公共厕所服务采购项目公开招标公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQbtYZHi5rogIA6YxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394074/RO=10/RU=https%3a%2f%2fggzyfw.beijing.gov.cn%2fjyxxcggg%2f20261202%2f5809434.html/RK=0/RS=YyaOm.IObr1uIphOf5bgyabfSq0-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "北京市",
+      "amount": "",
+      "snippet": "北京市公共资源交易服务平台 https://ggzyfw.beijing.gov.cn › jyxxcggg › 20261202 七所公厕维护费公共厕所服务采购项目公开招标公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100058,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 x",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIACwxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+x&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100059,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 g",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIACAxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+g&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100056,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 c",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIACgxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+c&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100053,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 b b",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIABQxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+b+b&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100054,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 1",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIACQxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+1&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100060,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 0000",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIADAxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzgEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+0000&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100057,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 00",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIABwxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+00&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100055,
+      "title": "site:gov.cn 集装箱厢房 招标 公告 0.",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQkjMaHi5rowIABgxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+0.&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E9%9B%86%E8%A3%85%E7%AE%B1%E5%8E%A2%E6%88%BF+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 集装箱厢房 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 集装箱厢房 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100049,
+      "title": "site:gov.cn 移动公厕 招标 公告 x",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQbtYZHi5rogIA84xXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzcEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+x&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100051,
+      "title": "site:gov.cn 移动公厕 招标 公告 kali",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQbtYZHi5rogIA9IxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzgEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+kali&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100048,
+      "title": "site:gov.cn 移动公厕 招标 公告 c",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQbtYZHi5rogIA74xXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzMEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+c&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100044,
+      "title": "site:gov.cn 移动公厕 招标 公告 b b",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQbtYZHi5rogIA7YxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+b+b&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100045,
+      "title": "site:gov.cn 移动公厕 招标 公告 1",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQbtYZHi5rogIA8YxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzUEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+1&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100050,
+      "title": "site:gov.cn 移动公厕 招标 公告 0000",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQbtYZHi5rogIA8IxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzQEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+0000&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100047,
+      "title": "site:gov.cn 移动公厕 招标 公告 00",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQbtYZHi5rogIA8oxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzYEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+00&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100046,
+      "title": "site:gov.cn 移动公厕 招标 公告 0.",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://search.yahoo.com/scout/chat;_ylt=A2RQbtYZHi5rogIA7oxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzIEdnRpZAMEc2VjA3JlbC1ib3Q-;_ylc=X3IDMgRydAMw?nojs=1&p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&q=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A+0.&fr2=p%3As%2Cv%3Aw%2Cm%3Ars-bottom%2Cct%3Asct%2Csa_mk%3A0",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "Yahoo Scout Sign In Home Today's news US Politics World Weather Climate change Science Originals Newsletters Games Life Health Parenting Horoscopes Shopping Food Travel Autos Gift ideas Buying guides Entertainment Celebrity TV Movies Music How to Watch Interviews Videos Nonfiction Hotlist Finance My portfolio News Markets Research Community Personal finance ",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    },
+    {
+      "id": 100040,
+      "title": "ccgp-xizang.gov.cn http://www.ccgp-xizang.gov.cn › freecms › site 移动公共厕所采购项目竞争性磋商公告",
+      "source_name": "Yahoo Search Fallback",
+      "source_kind": "search-fallback",
+      "source_url": "https://rd.search.yahoo.com/_ylt=A2RQbtYZHi5rogIA5YxXNyoA;_ylu=Y29sbwN1cy13ZXN0LTIEcG9zAzEEdnRpZAMEc2VjA3Ny;_ylc=X3IDMgRydAMw/RV=2/RE=1799394074/RO=10/RU=http%3a%2f%2fwww.ccgp-xizang.gov.cn%2ffreecms%2fsite%2fxizang%2fxzcggg%2finfo%2f2026%2f178832.html/RK=0/RS=8V0fhFxJOp05yGVmL2NvpXZbdVg-",
+      "search_url": "https://search.yahoo.com/search?p=site%3Agov.cn+%E7%A7%BB%E5%8A%A8%E5%85%AC%E5%8E%95+%E6%8B%9B%E6%A0%87+%E5%85%AC%E5%91%8A&btf=m&nojs=1",
+      "query_keyword": "site:gov.cn 移动公厕 招标 公告",
+      "published": "",
+      "region": "",
+      "amount": "",
+      "snippet": "ccgp-xizang.gov.cn http://www.ccgp-xizang.gov.cn › freecms › site 移动公共厕所采购项目竞争性磋商公告",
+      "tags": [
+        "adjacent-space"
+      ],
+      "score": 1,
+      "priority": "Watch",
+      "opportunity_type": "Adjacent",
+      "summary": "该项目属于公厕、垃圾房、箱房等邻近模块化空间采购，命中检索词“site:gov.cn 移动公厕 招标 公告”。虽然不是直接烟草项目，但对箱体类产品和场景型销售仍有参考价值。",
+      "sales_angle": "建议作为销售补充线索跟进，优先判断是否可延展到吸烟亭、值守岗亭或其他模块化空间需求。",
+      "next_action": "先打开原公告，确认采购单位、项目范围、报名/投标截止时间，以及标书购买或下载路径。",
+      "source_name_zh": "Yahoo 公开检索补充源",
+      "priority_zh": "观察",
+      "opportunity_type_zh": "邻近机会",
+      "tags_zh": [
+        "邻近空间"
+      ]
+    }
+  ]
+}
